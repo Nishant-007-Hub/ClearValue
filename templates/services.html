@@ -1,0 +1,170 @@
+{% extends "base.html" %}
+{% block title %}Services – {{ settings.APP_NAME }}{% endblock %}
+{% block description %}Estate & Wealth, Tax Diversification, Liquid Fund Creation, Retirement Planning, and Protection Planning services.{% endblock %}
+
+{% block content %}
+<!-- Page header -->
+<section class="page-header">
+  <div class="page-header-inner">
+    <span class="hero-eyebrow">Our Services</span>
+    <h1 class="page-title">Financial Solutions<br><em>Built for You</em></h1>
+    <p class="page-subtitle">Five comprehensive service areas covering every dimension of your financial life.</p>
+  </div>
+  <div class="geo-shape tri-1"></div>
+  <div class="geo-shape tri-2"></div>
+  <div class="geo-shape circle-1"></div>
+</section>
+
+<!-- Services grid -->
+<section class="section-cream">
+  <div class="services-grid">
+    <div id="estate" class="service-card reveal" style="transition-delay:0.1s">
+      <div class="service-num">01</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="service-name">Estate &amp; Wealth</div>
+      <div class="service-desc">Comprehensive estate planning to protect and transfer your assets with confidence, minimizing taxes and delays for your loved ones.</div>
+      <div class="service-tags">
+        <span>Will &amp; Living Trust</span>
+        <span>POA</span>
+        <span>HIPAA Authorization</span>
+        <span>Probate Avoidance</span>
+      </div>
+    </div>
+
+    <div id="tax" class="service-card reveal" style="transition-delay:0.2s">
+      <div class="service-num">02</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      <div class="service-name">Tax Diversification</div>
+      <div class="service-desc">Smart tax strategies to reduce your liability today and in retirement — both for individuals and business owners.</div>
+      <div class="service-tags">
+        <span>Personal Tax-Saving</span>
+        <span>Business Solutions</span>
+      </div>
+    </div>
+
+    <div id="retirement" class="service-card reveal" style="transition-delay:0.3s">
+      <div class="service-num">03</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <div class="service-name">Retirement Planning</div>
+      <div class="service-desc">Build a guaranteed, tax-free lifetime income with IRA, Roth IRA, and Annuity solutions designed to protect your principal and leave a lasting legacy.</div>
+      <div class="service-tags">
+        <span>IRA &amp; Roth IRA</span>
+        <span>Annuity</span>
+        <span>Tax-Free Income</span>
+        <span>Guaranteed Lifetime</span>
+      </div>
+    </div>
+
+    <div id="liquid" class="service-card reveal" style="transition-delay:0.4s">
+      <div class="service-num">04</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </div>
+      <div class="service-name">Liquid Fund Creation</div>
+      <div class="service-desc">Build accessible funds for life's most important milestones — from your child's education to personal income and emergency reserves.</div>
+      <div class="service-tags">
+        <span>Kids' College Fund</span>
+        <span>Personal Income</span>
+        <span>Emergency Fund</span>
+      </div>
+    </div>
+
+    <div id="protection" class="service-card wide reveal" style="transition-delay:0.5s">
+      <div class="service-num">05</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div class="service-name">Protection Planning</div>
+      <div class="service-desc">Comprehensive life insurance and protection planning ensures your family's financial security no matter what life brings — from mortgage protection to final expense coverage and beyond.</div>
+      <div class="service-tags">
+        <span>Mortgage Protection</span>
+        <span>Asset Protection</span>
+        <span>Final Expense</span>
+        <span>Living Benefits</span>
+        <span>Family Coverage</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Detailed service breakdown -->
+<section class="section-white">
+  <div class="services-header">
+    <div class="reveal">
+      <span class="section-label">Deep Dive</span>
+      <h2 class="section-title">What's Included<br><em>in Every Plan</em></h2>
+      <div class="divider"></div>
+    </div>
+  </div>
+
+  <div class="detail-grid">
+    <div class="detail-card reveal">
+      <h3>Retirement Planning</h3>
+      <ul>
+        <li>IRA, Roth IRA, Annuity options</li>
+        <li>Accumulate wealth for retirement</li>
+        <li>Protect your principal amount</li>
+        <li>Enjoy tax-deferred growth</li>
+        <li>Flexible withdrawals to suit your needs</li>
+        <li>Receive guaranteed lifetime income</li>
+        <li>Leave a lasting legacy for your loved ones</li>
+      </ul>
+    </div>
+
+    <div class="detail-card reveal" style="transition-delay:0.1s">
+      <h3>Kids' College Savings Plan</h3>
+      <ul>
+        <li>Save for your child's future education</li>
+        <li>Protect your cash value and ensure growth</li>
+        <li>Benefit from tax-advantaged savings</li>
+        <li>Flexible use for retirement income if needed</li>
+        <li>Secure your family's legacy</li>
+      </ul>
+    </div>
+
+    <div class="detail-card reveal" style="transition-delay:0.2s">
+      <h3>Proper Protection Planning</h3>
+      <p style="margin-bottom:1rem; color: var(--text-mid);">Secure your family's future with a comprehensive life insurance plan offering:</p>
+      <ul>
+        <li>Financial protection for your loved ones</li>
+        <li>Peace of mind through living benefits</li>
+        <li>Coverage tailored to your needs</li>
+        <li>Final expense coverage</li>
+      </ul>
+    </div>
+
+    <div class="detail-card reveal" style="transition-delay:0.3s">
+      <h3>Will &amp; Living Trust Services</h3>
+      <p style="margin-bottom:1rem; color: var(--text-mid);">Protect your assets and preserve your legacy with a well-structured estate plan that includes:</p>
+      <ul>
+        <li>Will preparation</li>
+        <li>Living trust solutions</li>
+        <li>Comprehensive guidance for estate protection</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Business opportunity -->
+<section class="cta-strip">
+  <div class="cta-strip-inner reveal">
+    <div>
+      <span class="section-label" style="color: rgba(255,255,255,0.7)">Business Opportunity</span>
+      <h2 class="section-title" style="color: white">Build Your Own<br><em>Financial Practice</em></h2>
+      <p style="color: rgba(255,255,255,0.65); max-width: 500px; margin-top: 1rem; line-height: 1.7;">
+        Interested in building your own financial practice? We offer a business opportunity for motivated professionals.
+      </p>
+    </div>
+    <a href="{{ url_for('contact') }}" class="btn-primary">
+      Learn More
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </a>
+  </div>
+</section>
+{% endblock %}

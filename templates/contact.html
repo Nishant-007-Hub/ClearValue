@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block title %}Contact Us – {{ settings.APP_NAME }}{% endblock %}
+{% block description %}Get in touch with ClearValue Consulting LLC for a free, no-obligation financial consultation.{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <div class="page-header-inner">
+    <span class="hero-eyebrow">Get In Touch</span>
+    <h1 class="page-title">Let's Start Your<br><em>Journey</em></h1>
+    <p class="page-subtitle">Reach out for a free, no-obligation consultation. We're here to listen, guide, and help.</p>
+  </div>
+  <div class="geo-shape tri-1"></div>
+  <div class="geo-shape circle-1"></div>
+</section>
+
+<section class="section-white">
+  <div class="contact-grid">
+    <div class="reveal-left">
+      <span class="section-label">Contact Details</span>
+      <h2 class="section-title">We're Here<br><em>to Help</em></h2>
+      <div class="divider"></div>
+      <p class="section-lead">Whether you have a quick question or want to start a comprehensive financial plan, we'd love to hear from you.</p>
+
+      <div style="margin-top:2.5rem">
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-value"><a href="tel:7328954688">{{ settings.BUSINESS_PHONE }}</a></div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-value"><a href="mailto:{{ settings.BUSINESS_EMAIL }}">{{ settings.BUSINESS_EMAIL }}</a></div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 14 8 14s8-8.75 8-14a8 8 0 0 0-8-8z"/></svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Company</div>
+            <div class="contact-detail-value">{{ settings.APP_NAME }}</div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Response Time</div>
+            <div class="contact-detail-value">Within 24 hours</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-services-note">
+        <h4>Services Available</h4>
+        <ul>
+          <li>Estate &amp; Wealth</li>
+          <li>Tax Diversification</li>
+          <li>Liquid Fund Creation</li>
+          <li>Retirement Planning</li>
+          <li>Protection Planning</li>
+          <li>Business Opportunity</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal">
+      <div class="form-title">Send Us a Message</div>
+      <div class="form-subtitle">Fill out the form and we'll get back to you within 24 hours.</div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required minlength="2" maxlength="100" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" maxlength="30" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Service of Interest</label>
+          <select id="service" name="service">
+            <option value="">Select a service...</option>
+            <option>Estate &amp; Wealth Planning</option>
+            <option>Tax Diversification</option>
+            <option>Liquid Fund Creation</option>
+            <option>Retirement Planning</option>
+            <option>Protection Planning</option>
+            <option>Business Opportunity</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" placeholder="Tell us about your financial goals or questions..." required minlength="10" maxlength="2000"></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">
+          Send Message →
+        </button>
+        <div class="form-message" id="formMessage" role="alert" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}{{ settings.APP_NAME }} – Plan. Protect. Prosper.{% endblock %}
+
+{% block content %}
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-stripe"></div>
+  </div>
+  <div class="geo-shape tri-1"></div>
+  <div class="geo-shape tri-2"></div>
+  <div class="geo-shape circle-1"></div>
+  <div class="geo-shape circle-2"></div>
+
+  <div class="hero-content">
+    <span class="hero-eyebrow">Licensed Financial Professionals</span>
+    <h1 class="hero-h1">
+      Plan.<br>
+      <em>Protect.</em>
+      <strong>Prosper.</strong>
+    </h1>
+    <p class="hero-sub">
+      Secure your family, protect your wealth, and build a worry-free future
+      with personalized financial solutions tailored to your goals.
+    </p>
+    <div class="hero-actions">
+      <a href="{{ url_for('services') }}" class="btn-primary">
+        Explore Services
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+      <a href="{{ url_for('contact') }}" class="btn-outline">Free Consultation</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item"><div class="stat-num">5+</div><div class="stat-label">Service Areas</div></div>
+    <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Client-First Approach</div></div>
+    <div class="stat-item"><div class="stat-num">∞</div><div class="stat-label">Personalized Solutions</div></div>
+    <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">Licensed Professionals</div></div>
+  </div>
+</section>
+
+<!-- Quick services teaser -->
+<section class="section-light">
+  <div class="services-header">
+    <div class="reveal">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Comprehensive<br><em>Financial Solutions</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reveal" style="transition-delay:0.2s">
+      <p class="services-intro-text">
+        Five core service areas working in harmony to give you complete financial peace of mind —
+        from estate planning to retirement, tax strategy, and protection.
+      </p>
+    </div>
+  </div>
+
+  <div class="services-teaser-grid">
+    <a href="{{ url_for('services') }}#estate" class="teaser-card reveal" style="transition-delay:0.1s">
+      <div class="teaser-num">01</div>
+      <div class="teaser-name">Estate &amp; Wealth</div>
+      <div class="teaser-arrow">→</div>
+    </a>
+    <a href="{{ url_for('services') }}#tax" class="teaser-card reveal" style="transition-delay:0.2s">
+      <div class="teaser-num">02</div>
+      <div class="teaser-name">Tax Diversification</div>
+      <div class="teaser-arrow">→</div>
+    </a>
+    <a href="{{ url_for('services') }}#retirement" class="teaser-card reveal" style="transition-delay:0.3s">
+      <div class="teaser-num">03</div>
+      <div class="teaser-name">Retirement Planning</div>
+      <div class="teaser-arrow">→</div>
+    </a>
+    <a href="{{ url_for('services') }}#liquid" class="teaser-card reveal" style="transition-delay:0.4s">
+      <div class="teaser-num">04</div>
+      <div class="teaser-name">Liquid Fund Creation</div>
+      <div class="teaser-arrow">→</div>
+    </a>
+    <a href="{{ url_for('services') }}#protection" class="teaser-card reveal" style="transition-delay:0.5s">
+      <div class="teaser-num">05</div>
+      <div class="teaser-name">Protection Planning</div>
+      <div class="teaser-arrow">→</div>
+    </a>
+  </div>
+</section>
+
+<!-- CTA strip -->
+<section class="cta-strip">
+  <div class="cta-strip-inner reveal">
+    <div>
+      <span class="section-label" style="color: rgba(255,255,255,0.7)">Ready to Begin?</span>
+      <h2 class="section-title" style="color: white">Your Financial Future<br><em>Starts with a Conversation</em></h2>
+    </div>
+    <a href="{{ url_for('contact') }}" class="btn-primary">
+      Schedule Free Consultation
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </a>
+  </div>
+</section>
+{% endblock %}

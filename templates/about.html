@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% block title %}About Us – {{ settings.APP_NAME }}{% endblock %}
+{% block description %}Meet Jayesh and Sheetal Vaghasiya, Licensed Financial Professionals at ClearValue Consulting LLC.{% endblock %}
+
+{% block content %}
+<!-- Page header -->
+<section class="page-header">
+  <div class="page-header-inner">
+    <span class="hero-eyebrow">About Us</span>
+    <h1 class="page-title">We Put Your<br><em>Family First</em></h1>
+    <p class="page-subtitle">Licensed Financial Professionals dedicated to your financial success.</p>
+  </div>
+  <div class="geo-shape tri-1"></div>
+  <div class="geo-shape circle-1"></div>
+</section>
+
+<!-- About content -->
+<section class="section-white">
+  <div class="about-grid">
+    <div class="about-visual reveal-left">
+      <div class="about-card-stack">
+        <div class="about-card-bg"></div>
+        <div class="about-card-front">
+          <img src="{{ url_for('static', path='images/family.jpg') }}" alt="Happy family" class="about-family-photo" onerror="this.style.display='none';">
+          <div class="about-card-quote">
+            "Your financial success<br>is <em>our</em> goal."
+            <strong>Jayesh &amp; Sheetal Vaghasiya</strong>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">LFP</span>
+          <span class="about-badge-text">Licensed<br>Professionals</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <span class="section-label">Our Story</span>
+      <h2 class="section-title">Trusted Guidance for<br><em>Every Stage of Life</em></h2>
+      <div class="divider"></div>
+      <p class="section-lead">
+        Jayesh and Sheetal Vaghasiya are Licensed Financial Professionals at the helm
+        of ClearValue Consulting LLC. With deep expertise spanning estate planning,
+        retirement strategy, tax optimization, and family protection, we provide
+        clear and actionable guidance for every stage of life.
+      </p>
+      <p class="section-lead" style="margin-top:1rem">
+        We believe financial planning should be approachable, transparent, and centered
+        on your unique needs — not on selling products. Every recommendation we make
+        starts with understanding your goals, your family, and your circumstances.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section-cream">
+  <div class="services-header" style="margin-bottom: 3rem">
+    <div class="reveal">
+      <span class="section-label">Why Work With Us</span>
+      <h2 class="section-title">Built on <em>Trust,</em><br>Driven by Care</h2>
+      <div class="divider"></div>
+    </div>
+  </div>
+
+  <div class="values-grid">
+    <div class="value-card reveal">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Integrity</h3>
+      <p>We are honest, transparent, and dedicated to always putting our clients' needs first — even when it's not the easy path.</p>
+    </div>
+    <div class="value-card reveal" style="transition-delay:0.1s">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      </div>
+      <h3>Expertise</h3>
+      <p>With in-depth knowledge of financial strategies, we ensure you get the right plans — never the most profitable ones for us.</p>
+    </div>
+    <div class="value-card reveal" style="transition-delay:0.2s">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <h3>Clear Communication</h3>
+      <p>We keep things simple and clear. Building strong, trusted relationships through open dialogue is our top priority.</p>
+    </div>
+    <div class="value-card reveal" style="transition-delay:0.3s">
+      <div class="value-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h3>Personalized Care</h3>
+      <p>Every client is different. We take time to understand your unique situation and deliver solutions designed just for you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="section-white">
+  <div class="services-header">
+    <div class="reveal">
+      <span class="section-label">Meet the Team</span>
+      <h2 class="section-title">Your Financial Partners</h2>
+      <div class="divider"></div>
+    </div>
+  </div>
+
+  <div class="team-grid">
+    <div class="team-card reveal">
+      <div class="team-avatar-large">
+        <img src="{{ url_for('static', path='images/team.jpg') }}" alt="Jayesh &amp; Sheetal Vaghasiya" class="team-photo" onerror="this.style.display='none';this.parentElement.innerHTML='JV';">
+      </div>
+      <h3>Jayesh Vaghasiya</h3>
+      <span class="team-card-role">Licensed Financial Professional</span>
+      <p>Specializes in retirement strategies, estate planning, and helping families build sustainable wealth across generations.</p>
+    </div>
+    <div class="team-card reveal" style="transition-delay:0.15s">
+      <div class="team-avatar-large alt">
+        <img src="{{ url_for('static', path='images/team.jpg') }}" alt="Jayesh &amp; Sheetal Vaghasiya" class="team-photo" onerror="this.style.display='none';this.parentElement.innerHTML='SV';">
+      </div>
+      <h3>Sheetal Vaghasiya</h3>
+      <span class="team-card-role">Licensed Financial Professional</span>
+      <p>Focuses on tax-efficient strategies, protection planning, and providing clear guidance on complex financial decisions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-strip">
+  <div class="cta-strip-inner reveal">
+    <div>
+      <span class="section-label" style="color: rgba(255,255,255,0.7)">Get in Touch</span>
+      <h2 class="section-title" style="color: white">Let's Build Your<br><em>Financial Future Together</em></h2>
+    </div>
+    <a href="{{ url_for('contact') }}" class="btn-primary">
+      Contact Us Today
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+    </a>
+  </div>
+</section>
+{% endblock %}

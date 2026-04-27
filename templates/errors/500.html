@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Server Error – {{ settings.APP_NAME }}{% endblock %}
+
+{% block content %}
+<section class="error-page">
+  <div class="error-inner">
+    <div class="error-code">500</div>
+    <h1>Something Went Wrong</h1>
+    <p>We're working to fix this. Please try again in a moment, or contact us directly.</p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:2rem;">
+      <a href="{{ url_for('home') }}" class="btn-primary">Back to Home</a>
+      <a href="tel:7328954688" class="btn-outline" style="color: var(--navy); border-color: var(--navy);">Call Us</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
