@@ -9,8 +9,7 @@ import time
 from app.core.config import settings
 from app.core.logging_config import setup_logging, get_logger
 from app.core.templates import templates
-from app.routers import contact
-from app.routers.routers import pages
+from app.routers import contact, pages
 
 # Initialize logging FIRST
 setup_logging()
@@ -75,15 +74,11 @@ async def http_exception_handler(request: Request, exc: StarletteHTTPException):
     logger.warning(f"HTTP {exc.status_code} on {request.url.path}: {exc.detail}")
     if exc.status_code == 404:
         return templates.TemplateResponse(
-            "errors/404.html",
-            {"request": request, "settings": settings},
-            status_code=404,
+            request, "errors/404.html", {"settings": settings}, status_code=404
         )
     if exc.status_code == 500:
         return templates.TemplateResponse(
-            "errors/500.html",
-            {"request": request, "settings": settings},
-            status_code=500,
+            request, "errors/500.html", {"settings": settings}, status_code=500
         )
     return JSONResponse(
         status_code=exc.status_code,
@@ -106,9 +101,7 @@ async def general_exception_handler(request: Request, exc: Exception):
         f"Unhandled {type(exc).__name__} on {request.url.path}: {exc}",
     )
     return templates.TemplateResponse(
-        "errors/500.html",
-        {"request": request, "settings": settings},
-        status_code=500,
+        request, "errors/500.html", {"settings": settings}, status_code=500
     )
 
 
