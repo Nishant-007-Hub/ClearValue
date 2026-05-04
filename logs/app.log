@@ -1,0 +1,66 @@
+2026-05-04 02:21:15 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 02:21:15 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 02:21:15 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 02:21:15 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 02:21:15 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 02:21:22 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 02:21:22 | INFO     | main | log_requests:57 | ← GET / status=200 time=183.06ms
+2026-05-04 02:21:28 | INFO     | main | log_requests:53 | → GET /services from 172.18.0.1
+2026-05-04 02:21:28 | INFO     | main | log_requests:57 | ← GET /services status=200 time=52.85ms
+2026-05-04 02:23:10 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 02:23:10 | INFO     | main | log_requests:57 | ← GET / status=200 time=16.82ms
+2026-05-04 18:30:00 | INFO     | main | lifespan:28 | Application shutting down gracefully
+2026-05-04 20:13:46 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 20:13:46 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 20:13:46 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 20:13:46 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 20:13:46 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 20:13:51 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 20:13:51 | INFO     | main | log_requests:57 | ← GET / status=200 time=189.99ms
+2026-05-04 20:13:52 | INFO     | main | log_requests:53 | → GET /static/css/main.css from 172.18.0.1
+2026-05-04 20:13:52 | INFO     | main | log_requests:57 | ← GET /static/css/main.css status=304 time=31.17ms
+2026-05-04 20:13:52 | INFO     | main | log_requests:53 | → GET /static/js/main.js from 172.18.0.1
+2026-05-04 20:13:52 | INFO     | main | log_requests:57 | ← GET /static/js/main.js status=304 time=41.90ms
+2026-05-04 20:16:02 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:16:02 | INFO     | main | log_requests:57 | ← GET /about status=200 time=64.59ms
+2026-05-04 20:16:41 | INFO     | main | lifespan:28 | Application shutting down gracefully
+2026-05-04 20:17:51 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 20:17:51 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 20:17:51 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 20:17:51 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 20:17:51 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 20:17:55 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:17:55 | INFO     | main | log_requests:57 | ← GET /about status=200 time=208.72ms
+2026-05-04 20:17:56 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:17:56 | INFO     | main | log_requests:57 | ← GET /about status=200 time=19.15ms
+2026-05-04 20:17:59 | INFO     | main | log_requests:53 | → GET /static/images/favicon.svg from 172.18.0.1
+2026-05-04 20:17:59 | INFO     | main | log_requests:57 | ← GET /static/images/favicon.svg status=304 time=46.25ms
+2026-05-04 20:19:51 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 20:19:51 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 20:19:51 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 20:19:51 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 20:19:51 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 20:19:58 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 20:19:58 | INFO     | main | log_requests:57 | ← GET / status=200 time=185.88ms
+2026-05-04 20:20:00 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:20:00 | INFO     | main | log_requests:57 | ← GET /about status=200 time=76.05ms
+2026-05-04 20:20:29 | INFO     | main | lifespan:28 | Application shutting down gracefully
+2026-05-04 20:20:57 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 20:20:57 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 20:20:57 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 20:20:57 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 20:20:57 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 20:21:20 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 20:21:20 | INFO     | main | log_requests:57 | ← GET / status=200 time=181.26ms
+2026-05-04 20:21:25 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:21:25 | INFO     | main | log_requests:57 | ← GET /about status=200 time=79.24ms
+2026-05-04 20:22:01 | INFO     | main | lifespan:28 | Application shutting down gracefully
+2026-05-04 20:22:59 | INFO     | main | lifespan:22 | ============================================================
+2026-05-04 20:22:59 | INFO     | main | lifespan:23 | Starting ClearValue Consulting LLC v1.0.0
+2026-05-04 20:22:59 | INFO     | main | lifespan:24 | Environment: development
+2026-05-04 20:22:59 | INFO     | main | lifespan:25 | Debug mode: True
+2026-05-04 20:22:59 | INFO     | main | lifespan:26 | ============================================================
+2026-05-04 20:23:10 | INFO     | main | log_requests:53 | → GET / from 172.18.0.1
+2026-05-04 20:23:10 | INFO     | main | log_requests:57 | ← GET / status=200 time=170.44ms
+2026-05-04 20:23:13 | INFO     | main | log_requests:53 | → GET /about from 172.18.0.1
+2026-05-04 20:23:13 | INFO     | main | log_requests:57 | ← GET /about status=200 time=60.13ms
